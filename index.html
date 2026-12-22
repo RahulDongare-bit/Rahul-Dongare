@@ -1,0 +1,622 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Rahul Dongare's professional Finance and Investment Banking portfolio.">
+<title>Rahul Dongare | Finance Portfolio</title>
+
+<style>
+:root {
+  --navy: #091a33;
+  --blue: #153e68;
+  --gold: #e8bd65;
+  --white: #ffffff;
+  --light: #f4f7fc;
+  --text: #26364a;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background: var(--light);
+  color: var(--text);
+  line-height: 1.7;
+}
+
+header {
+  background: rgba(9, 26, 51, 0.96);
+  padding: 18px 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: 0 3px 15px rgba(0,0,0,.15);
+}
+
+.logo {
+  color: var(--gold);
+  font-size: 23px;
+  font-weight: 700;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 17px;
+  font-size: 14px;
+  transition: color .3s;
+}
+
+nav a:hover {
+  color: var(--gold);
+}
+
+.hero {
+  background: linear-gradient(135deg, #091a33, #153e68, #091a33);
+  background-size: 200% 200%;
+  animation: gradientMove 9s ease infinite;
+  color: white;
+  text-align: center;
+  padding: 110px 20px;
+  overflow: hidden;
+}
+
+@keyframes gradientMove {
+  0%, 100% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+}
+
+.hero-content {
+  animation: fadeUp 1.2s ease both;
+}
+
+.tag {
+  color: var(--gold);
+  letter-spacing: 3px;
+  font-size: 13px;
+  text-transform: uppercase;
+}
+
+.hero h1 {
+  font-size: 50px;
+  margin: 15px 0;
+}
+
+.hero h3 {
+  color: var(--gold);
+  font-size: 21px;
+  min-height: 36px;
+}
+
+.hero p {
+  max-width: 680px;
+  margin: 20px auto;
+  color: #e0e8f2;
+}
+
+.cursor {
+  display: inline-block;
+  color: var(--gold);
+  animation: blink .8s infinite;
+}
+
+@keyframes blink {
+  50% { opacity: 0; }
+}
+
+.btn {
+  display: inline-block;
+  background: var(--gold);
+  color: var(--navy);
+  padding: 12px 25px;
+  margin: 10px 7px;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: transform .3s, box-shadow .3s, background .3s;
+}
+
+.btn:hover {
+  background: white;
+  transform: translateY(-5px);
+  box-shadow: 0 8px 22px rgba(232,189,101,.3);
+}
+
+.btn-outline {
+  background: transparent;
+  color: var(--gold);
+  border: 1px solid var(--gold);
+}
+
+section {
+  padding: 65px 9%;
+  scroll-margin-top: 80px;
+}
+
+.section-title {
+  color: var(--navy);
+  font-size: 29px;
+  margin-bottom: 28px;
+  border-bottom: 3px solid var(--gold);
+  display: inline-block;
+  padding-bottom: 7px;
+}
+
+.card {
+  background: white;
+  padding: 25px;
+  border-radius: 10px;
+  border: 1px solid #e5eaf1;
+  box-shadow: 0 5px 20px rgba(13,39,70,.06);
+  transition: transform .35s, box-shadow .35s;
+}
+
+.card:hover {
+  transform: translateY(-7px);
+  box-shadow: 0 12px 28px rgba(13,39,70,.13);
+}
+
+.card h3 {
+  color: var(--blue);
+  margin-bottom: 10px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 22px;
+}
+
+ul {
+  padding-left: 20px;
+}
+
+.skills span {
+  display: inline-block;
+  background: #eaf0f8;
+  color: var(--blue);
+  padding: 9px 16px;
+  margin: 6px;
+  border-radius: 25px;
+  transition: .3s;
+}
+
+.skills span:hover {
+  background: var(--navy);
+  color: white;
+  transform: scale(1.06);
+}
+
+.project-label {
+  color: #a77b27;
+  font-size: 12px;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.contact-section {
+  background: #eaf0f8;
+}
+
+.contact-link {
+  display: block;
+  color: var(--blue);
+  text-decoration: none;
+  margin: 12px 0;
+  overflow-wrap: anywhere;
+  transition: color .3s;
+}
+
+.contact-link:hover {
+  color: #a77b27;
+}
+
+footer {
+  background: var(--navy);
+  color: #dce5f0;
+  text-align: center;
+  padding: 25px;
+}
+
+#backToTop {
+  position: fixed;
+  bottom: 25px;
+  right: 25px;
+  width: 48px;
+  height: 48px;
+  border: none;
+  border-radius: 50%;
+  background: var(--gold);
+  color: var(--navy);
+  font-size: 24px;
+  font-weight: bold;
+  cursor: pointer;
+  box-shadow: 0 4px 15px rgba(0,0,0,.2);
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(15px);
+  transition: .3s;
+  z-index: 99;
+}
+
+#backToTop.visible {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+#backToTop:hover {
+  background: var(--navy);
+  color: var(--gold);
+}
+
+.reveal {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity .8s ease, transform .8s ease;
+}
+
+.reveal.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@media(max-width:700px) {
+  header {
+    justify-content: center;
+    text-align: center;
+  }
+
+  nav {
+    text-align: center;
+  }
+
+  nav a {
+    display: inline-block;
+    margin: 6px;
+  }
+
+  .hero h1 {
+    font-size: 36px;
+  }
+
+  .hero h3 {
+    font-size: 17px;
+  }
+
+  section {
+    padding: 45px 6%;
+  }
+}
+
+@media(prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    scroll-behavior: auto !important;
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: .01ms !important;
+  }
+
+  .reveal {
+    opacity: 1;
+    transform: none;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">Rahul Dongare</div>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#education">Education</a>
+    <a href="#experience">Internship</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<div class="hero">
+  <div class="hero-content">
+    <div class="tag">Welcome to my professional portfolio</div>
+    <h1>Rahul Dongare</h1>
+    <h3><span id="typing"></span><span class="cursor">|</span></h3>
+    <p>
+      MBA Finance graduate interested in Investment Banking Operations,
+      Financial Analysis, Financial Markets and Financial Services.
+    </p>
+    <a class="btn" href="#projects">Explore My Projects</a>
+    <a class="btn btn-outline"
+       href="https://www.linkedin.com/in/rahul-dongare-b9373b2a7/"
+       target="_blank" rel="noopener">LinkedIn Profile</a>
+  </div>
+</div>
+ 
+<section id="about" class="reveal">
+  <h2 class="section-title">About Me</h2>
+  <div class="card">
+    <p>
+      MBA Finance graduate with a strong academic foundation in
+      Finance, Accounting, Financial Markets and Investment Analysis.
+      Equipped with knowledge of financial instruments, investment
+      products and financial services, along with an interest in
+      Investment Banking Operations.
+    </p>
+
+    <br>
+
+    <p>
+      Completed the Certified Investment Banking Operations
+      Professional (CIBOP) course from Imarticus Learning,
+      developing knowledge of Trade Life Cycle, Corporate Actions,
+      Reference Data Management, Reconciliation, Settlement
+      Operations, KYC and AML processes.
+    </p>
+
+    <br>
+
+    <p>
+      Gained practical exposure through a Summer Internship at
+      Nippon India Mutual Fund, involving the analysis of 15+
+      mutual fund schemes and preparation of 10+ financial and
+      market trend reports using MS Excel.
+    </p>
+
+    <br>
+
+    <p>
+      Academic project experience includes research on digital
+      gold investments and their impact on the traditional gold
+      market, along with case-study analysis of AML and KYC
+      compliance in the banking sector.
+    </p>
+
+    <br>
+
+    <p>
+      Career interests include Investment Banking Operations,
+      Fund Accounting, Financial Analysis, Corporate Actions,
+      Reconciliation and KYC Operations.
+    </p>
+  </div>
+</section>
+
+<section id="education" class="reveal">
+  <h2 class="section-title">Education & Certification</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>MBA – Finance</h3>
+      <p>Postgraduate education in Finance.</p>
+    </div>
+    <div class="card">
+      <h3>Bachelor of Commerce</h3>
+      <p>Academic foundation in Commerce and Accounting.</p>
+    </div>
+    <div class="card">
+      <h3>CIBOP – Imarticus Learning</h3>
+      <p>Certified Investment Banking Operations Professional course.</p>
+    </div>
+  </div>
+</section>
+
+<section id="experience" class="reveal">
+  <h2 class="section-title">Internship Experience</h2>
+  <div class="card">
+    <h3>Nippon India Mutual Fund</h3>
+    <p><strong>Summer Internship</strong></p>
+    <ul>
+      <li>Analysed performance data of 15+ mutual fund schemes.</li>
+      <li>Prepared 10+ financial and market trend reports using MS Excel.</li>
+      <li>Studied SIP investment strategies and portfolio diversification methods.</li>
+    </ul>
+  </div>
+</section>
+
+<section id="skills" class="reveal">
+  <h2 class="section-title">Skills & Knowledge</h2>
+  <div class="card skills">
+    <span>MS Excel</span>
+    <span>Financial Analysis</span>
+    <span>Investment Banking Operations</span>
+    <span>Trade Life Cycle</span>
+    <span>Corporate Actions</span>
+    <span>Reconciliation</span>
+    <span>Reference Data Management</span>
+    <span>KYC & AML</span>
+    <span>Financial Markets</span>
+    <span>Mutual Funds</span>
+    <span>Accounting</span>
+  </div>
+</section>
+  
+<section id="projects" class="reveal">
+  <h2 class="section-title">Projects & Case Studies</h2>
+
+  <div class="grid">
+
+    <div class="card">
+      <div class="project-label">MBA Research Project</div>
+      <h3>Impact of Investment in Digital Gold on Traditional Gold Market</h3>
+      <p>
+        Research study examining digital gold investment preferences
+        and their impact on the traditional gold market.
+      </p>
+      <br>
+      <strong>Key Highlights:</strong>
+      <ul>
+        <li>Survey-based research involving 100 respondents.</li>
+        <li>Studied trust, pricing, awareness and regulatory factors.</li>
+        <li>Analysed investor preferences and reactions to market volatility.</li>
+        <li>Applied the Chi-Square test for hypothesis testing.</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <div class="project-label">Banking Compliance Case Study</div>
+      <h3>JPMorgan Chase – Anti-Money Laundering (AML) Case Study</h3>
+      <p>
+        Case-study analysis of AML and KYC compliance challenges
+        in banking, focusing on financial crime prevention and
+        regulatory compliance.
+      </p>
+      <br>
+      <strong>Key Highlights:</strong>
+      <ul>
+        <li>Studied Anti-Money Laundering principles and controls.</li>
+        <li>Examined Customer Due Diligence (CDD) and KYC processes.</li>
+        <li>Reviewed sanctions screening and transaction monitoring.</li>
+        <li>Studied compliance risks and lessons for financial institutions.</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <div class="project-label">Internship Analysis</div>
+      <h3>Mutual Fund Performance Analysis</h3>
+      <p>
+        Practical analysis of mutual fund schemes during the
+        Summer Internship at Nippon India Mutual Fund.
+      </p>
+      <br>
+      <strong>Key Highlights:</strong>
+      <ul>
+        <li>Analysed performance data of 15+ mutual fund schemes.</li>
+        <li>Prepared 10+ financial and market trend reports using Excel.</li>
+        <li>Studied SIP investment strategies.</li>
+        <li>Explored portfolio diversification methods.</li>
+      </ul>
+    </div>
+
+  </div>
+</section>
+
+
+<section id="contact" class="contact-section reveal">
+  <h2 class="section-title">Let's Connect</h2>
+  <div class="card">
+    <p>For professional opportunities and networking, feel free to connect.</p>
+    <a class="contact-link" href="mailto:rahuldongare1011@gmail.com">
+      ✉ Email: rahuldongare1011@gmail.com
+    </a>
+    <a class="contact-link"
+       href="https://www.linkedin.com/in/rahul-dongare-b9373b2a7/"
+       target="_blank" rel="noopener">
+      ↗ LinkedIn: Visit My Profile
+    </a>
+    <a class="contact-link"
+       href="https://github.com/RahulDongare-bit"
+       target="_blank" rel="noopener">
+      ↗ GitHub: View My Profile
+    </a>
+    <p><strong>Location:</strong> Maharashtra, India</p>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Rahul Dongare | Professional Finance Portfolio</p>
+</footer>
+
+<button id="backToTop" aria-label="Back to top" title="Back to top">↑</button>
+
+<script>
+// Typing animation
+const words = [
+  "MBA Finance Graduate",
+  "Investment Banking Operations",
+  "Financial Analysis",
+  "Financial Markets"
+];
+
+const typingElement = document.getElementById("typing");
+let wordIndex = 0;
+let charIndex = 0;
+let deleting = false;
+
+const reducedMotion = window.matchMedia(
+  "(prefers-reduced-motion: reduce)"
+).matches;
+
+function typeText() {
+  if (reducedMotion) {
+    typingElement.textContent = words[0];
+    return;
+  }
+
+  const word = words[wordIndex];
+
+  if (!deleting) {
+    typingElement.textContent = word.substring(0, charIndex + 1);
+    charIndex++;
+
+    if (charIndex === word.length) {
+      deleting = true;
+      setTimeout(typeText, 1400);
+      return;
+    }
+  } else {
+    typingElement.textContent = word.substring(0, charIndex - 1);
+    charIndex--;
+
+    if (charIndex === 0) {
+      deleting = false;
+      wordIndex = (wordIndex + 1) % words.length;
+    }
+  }
+
+  setTimeout(typeText, deleting ? 45 : 85);
+}
+
+typeText();
+
+// Scroll reveal animation
+const revealElements = document.querySelectorAll(".reveal");
+
+if ("IntersectionObserver" in window && !reducedMotion) {
+  const observer = new IntersectionObserver((entries, obs) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add("show");
+        obs.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.12 });
+
+  revealElements.forEach(element => observer.observe(element));
+} else {
+  revealElements.forEach(element => element.classList.add("show"));
+}
+
+// Back to top button
+const topButton = document.getElementById("backToTop");
+
+window.addEventListener("scroll", () => {
+  topButton.classList.toggle("visible", window.scrollY > 300);
+});
+
+topButton.addEventListener("click", () => {
+  window.scrollTo({ top: 0, behavior: "smooth" });
+});
+</script>
+
+</body>
+</html>
